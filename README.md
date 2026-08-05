@@ -4,15 +4,13 @@ A command-line Coffee Machine built with Python as part of **Day 15** of the **1
 
 This project simulates a real coffee vending machine where users can order drinks, insert coins, and receive change while managing available resources.
 
-## ✨ Features
-
-* ☕ Order Espresso, Latte, or Cappuccino
-* 💰 Coin processing system
-* 💵 Calculates and returns change
-* 📊 Resource management (Water, Milk, and Coffee)
-* 📋 Report command to display the remaining resources
-* 🔒 Prevents orders when resources are insufficient
-* 📴 Turn the machine off using the `off` command
+ Drink Selection — Choose from Espresso, Latte, and Cappuccino
+ Payment System — Accepts coins and calculates total payment
+ Change Calculation — Returns the correct change after purchase
+ Resource Management — Tracks available water, milk, and coffee
+ Machine Report — Displays current resources and earnings
+ Resource Checking — Prevents orders when ingredients are insufficient
+ Shutdown Option — Turns off the machine using the off command
 
 ## 🛠️ Concepts Practiced
 
@@ -33,6 +31,9 @@ This project simulates a real coffee vending machine where users can order drink
 
 ```
 ```
-This project helped me strengthen my understanding of Python fundamentals by combining multiple programming concepts into a practical, interactive application. It also improved my ability to organize code, manage program state, and build a menu-driven terminal application.
+Building this project helped me improve my understanding of Python fundamentals by combining multiple concepts into one interactive application.
 
-⭐ If you found this project helpful, feel free to fork the repository or leave a star!
+I learned how to manage program state, organize code using functions, handle user interactions, and create a menu-driven command-line application.
+
+
+
