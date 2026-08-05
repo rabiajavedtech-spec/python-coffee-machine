@@ -79,84 +79,11 @@ else:
     print("Invalid choice. Please choose espresso, latte, cappuccino, report, or off.")
 
 
-# def choose(choice):
-#    global water, milk, coffee, money,coins,game_continue
-#    print("Please insert Coins!")
-#    print("\n" * 1)
-#    quarter =float(input("How many quarters?"))
-#    dimes = float(input("How many dimes?"))
-#    nickles = float(input("How many nickles?"))
-#    pennies = float(input("How many pennies?"))
-#    coins = float((quarter*0.25)+(dimes*0.10)+(nickles*0.05)+(pennies*0.01))
-#    if choice=='latte':
-#     if latte_price > coins:
-#       print("You dont have enough money!")
-#       game_continue = True
-#     else:
-#      total = coins - latte_price
-#      print(f"Here is  ${total:.2f} in change.")
-#      print("Here is your Latte ☕ Enjoy! ")
-#      resources["water"] -= latte["water"]
-#      resources["milk"] -= latte["milk"]
-#      resources["coffee"] -= latte["coffee"]
-#      money += latte_price
-#      game_continue = True
-#
-#    elif choice=='espresso':
-#     if espresso_price>coins:
-#         print("You dont have enough money!")
-#         game_continue = True
-#     else:
-#         total = coins - espresso_price
-#         print(f"Here is  ${total:.2f} in change.")
-#         print("Here is your Espresso ☕ Enjoy! ")
-#         resources["water"] -= espresso["water"]
-#         resources["coffee"] -= espresso["coffee"]
-#         money += espresso_price
-#         game_continue=True
-#
-#    elif choice=='cappuccino':
-#     if cappuccino_price>coins:
-#         print("You dont have enough money!")
-#         game_continue=True
-#     else:
-#         total = coins - cappuccino_price
-#         print(f"Here is  ${total:.2f} in change.")
-#         print("Here is your Cappuccino ☕ Enjoy!")
-#         resources["water"] -= cappuccino["water"]
-#         resources["milk"] -= cappuccino["milk"]
-#         resources["coffee"] -= cappuccino["coffee"]
-#         money += cappuccino_price
-#         game_continue=True
-#
-#
-# game_continue =True
-# def check_resources(drink):
-#     for item in drink:
-#         if drink[item] > resources[item]:
-#             print(f"Sorry there is not enough {item}.")
-#             return False
-#     return True
-#
-# while game_continue :
-#   flavors=['Espresso','Latte','Cappuccino']
-#   for flavor in flavors:
-#      print(flavor)
-#   choice = input("Which flavor do you want?").lower()
-#
-#   if choice=='report':
-#    report()
-#
-#   if choice=='off':
-#    game_continue=False
-#
-#   if choice in ['latte', 'espresso', 'cappuccino']:
-#       if choice == "latte":
-#           if check_resources(latte):
-#               choose(choice)
-#
-#       elif choice == "espresso":
-#           if check_resources(espresso):
+
+
+
+
+
 #               choose(choice)
 #
 #       elif choice == "cappuccino":
