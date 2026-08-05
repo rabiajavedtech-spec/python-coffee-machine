@@ -84,8 +84,4 @@ else:
 
 
 
-#               choose(choice)
-#
-#       elif choice == "cappuccino":
-#           if check_resources(cappuccino):
-#               choose(choice)
+
