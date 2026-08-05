@@ -1,4 +1,4 @@
-# ☕ Coffee Machine (Python)
+# ☕ Coffee Machine - Python
 
 A command-line Coffee Machine built with Python as part of **Day 15** of the **100 Days of Code: Python Bootcamp** by Dr. Angela Yu.
 
